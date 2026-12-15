@@ -14,6 +14,20 @@ Laporan is a gno.land realm for teams where work is reviewed in order: a worker 
 
 The realm holds no funds and has no admin.
 
+## Live on the Onyx testnet
+
+- Realm: https://onyx.testnets.gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan
+- Package: `gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan`
+- A finished report with its history: https://onyx.testnets.gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan:r/1
+
+That report was run through all three seats by one operator holding three keys, as an example. Its two revisions are in `examples/`, so you can check them against the chain:
+
+```
+export LAPORAN_PKG=gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan
+export LAPORAN_REMOTE=https://rpc.onyx.testnets.gno.land:443
+node agent/laporan.mjs verify 1 examples/deploy-report-v2.md   # Match
+node agent/laporan.mjs verify 1 examples/deploy-report-v1.md   # MISMATCH, it was sent back
+```
 ## Try it on a local chain
 
 You need [Node.js](https://nodejs.org) 18 or newer, plus `gnokey` and `gnodev` from the [gno toolchain](https://docs.gno.land/builders/install).
@@ -95,5 +109,10 @@ The realm goes to `gno.land/r/<your address>/laporan`. `gnokey` asks for the pas
 
 - `realm/`: the realm. State changes are in `laporan.gno`, input checks in `validate.gno`, gnoweb pages in `render.gno`
 - `agent/laporan.mjs`: command line client, no dependencies
+- `examples/`: the two report files behind the example on Onyx
 - `scripts/demo.mjs`: the local demo
 - `scripts/deploy.mjs`: deploys to a local chain, the testnet or mainnet
+
+## License
+
+MIT
