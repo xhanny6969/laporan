@@ -18,6 +18,7 @@ The realm holds no funds and has no admin.
 
 - Realm: https://onyx.testnets.gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan
 - Package: `gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan`
+- Demo video, 92 seconds with captions: https://github.com/xhanny6969/laporan/releases/download/v0.1.0/laporan-demo.mp4
 - A finished report with its history: https://onyx.testnets.gno.land/r/g1a8p27ys3a3598tg0uyrar2uv2je8lvtcc78mc0/laporan:r/1
 
 That report was run through all three seats by one operator holding three keys, as an example. Its two revisions are in `examples/`, so you can check them against the chain:
