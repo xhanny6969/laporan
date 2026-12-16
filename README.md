@@ -29,6 +29,9 @@ export LAPORAN_REMOTE=https://rpc.onyx.testnets.gno.land:443
 node agent/laporan.mjs verify 1 examples/deploy-report-v2.md   # Match
 node agent/laporan.mjs verify 1 examples/deploy-report-v1.md   # MISMATCH, it was sent back
 ```
+![Example line on the Onyx testnet](docs/onyx-line.png)
+
+![Report 1 history on the Onyx testnet](docs/onyx-report.png)
 ## Try it on a local chain
 
 You need [Node.js](https://nodejs.org) 18 or newer, plus `gnokey` and `gnodev` from the [gno toolchain](https://docs.gno.land/builders/install).
